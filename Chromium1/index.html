@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+
+ <link rel="stylesheet" href="index.js">
+  <link rel="stylesheet" href="style.css">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <header>
+    
+
+    <nav class="navbar  container-fluid navbar-expand-lg">
+      <div class="container navbar">
+        <a class="navbar-brand" href="#"><img src="images/logooo.png" alt=""></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel"></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body  navbar-link ">
+            <ul class="navbar-nav   justify-content-end  flex-grow-1  ">
+              <li class="nav-item">
+                <a class="nav-link active  me-4 " aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item ">
+                <a class="nav-link me-4" href="about.html">About</a>
+              </li>
+              <li class="nav-item ">
+                <a class="nav-link me-4" href="service.html">Service</a>
+              </li>
+              <li class="nav-item  me-4">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+
+              </li>
+            </ul>
+
+          </div>
+        </div>
+      </div>
+    </nav>
+
+  </header>
+
+  <!-- home-slide -->
+  <div class="container-fluid home-content">
+    <div class="container  home_main_content   ">
+      <h3 class="fw-bold  text-light d-flex align-items-center  justify-content-center  display-3">SELECT YOUR
+        VEHICLE</h3>
+      <h4 class="fw-bold text-light d-flex align-items-center justify-content-center ">Over 100,000 Auto and Truck
+        Parts</h4>
+     
+
+    </div>
+
+  </div>
+  <section class="lamps mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 mb-3 mb-sm-0 col-12  my-lg-0 my-2">
+          <div class="card lamp-card ">
+            <div class="card-body ps-5 ">
+              <h5 class="card-title text-light fw-normal pt-4"> LAMPS & LIGHT</h5>
+              <h6 class="fw-bold text-light mt-2">MEGA SALE</h6>
+              <p class="card-text fs-small text-light fw-bold mt-3 mb-4">FROM$500</p>
+              <a href="#" class="btn btn-warning">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-12">
+          <div class="card lamp-card ">
+            <div class="card-body ps-5 ">
+              <h5 class="card-title text-light fw-normal pt-4"> BODY PARTS <br> FOR ANY VEHICLE </h5>
+
+              <p class="card-text fs-small text-light ">COUPE, SEDAN, SUV AND <br><span class="text-warning ">MANY
+                  MORE</span></p>
+              <a href="#" class="btn btn-warning">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="container mt-5 mb-5">
+    <div class="logo-carousel">
+        <div class="logo-track">
+            <div class="logo-slide">
+                <img src="asset/brand1.png" alt="airdnd">
+            </div>
+            <div class="logo-slide">
+                <img src="asset/brand2.png" alt="coinbuild">
+            </div>
+            <div class="logo-slide">
+                <img src="asset/brand3.png" alt="dirrbble">
+            </div>
+            <div class="logo-slide">
+                <img src="asset/brand4.png" alt="Instagirom">
+            </div>
+            <div class="logo-slide">
+                <img src="asset/brand5.png" alt="NEETFLIX">
+            </div>
+            <div class="logo-slide">
+                <img src="asset/brand6.png" alt="Pincorest">
+            </div>
+        </div>
+        <div class="carousel-btn d-flex justify-content-between">
+        <button class="carousel-control prev">&#129092;</button>
+        <button class="carousel-control next">&#129094;</button>
+        </div>
+    </div>
+</div>
+  
+  <section class="popular-categories">
+    <div class="container">
+      <h3 class="fw-bold mb-5">POPULAR <span class="fw-normal">CATEGORIES</span></h3>
+      <div class="row d-flex align-items-center">
+        <div class=" col-lg-4 ">
+          <div class="card mb-3">
+            <div class=" d-flex g-0 align-items-center justify-content-center">
+              <div class="col-md-4">
+                <img src="images/cata-h1-1.avif" class="img-fluid rounded-start" alt="...">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h6 class="card-title ms-4">BODY PARTS</h6>
+                  <p class="card-text">
+                  <ul>
+                    <li><a href="">Bumpers</a></li>
+                    <li>Doors</li>
+                    <li>Fenders</li>
+                    <li>Mirrors</li>
+                    <!-- <span>
+                      <li class="text-warning">Show All ></li>
+                    </span> -->
+                  </ul>
+                  </p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+        <div class=" col-lg-4">
+          <div class="card mb-3">
+            <div class="d-flex g-0 align-items-center justify-content-center g-0">
+              <div class="col-md-4">
+                <img src="images/cata-h1-2.avif" class="img-fluid rounded-start" alt="...">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h6 class="card-title ms-4">ELECTRONICS</h6>
+                  <p class="card-text">
+                  <ul>
+                    <li>Amplifiers</li>
+                    <li>Installation Parts</li>
+                    <li>Speakers</li>
+                    <li>Stereos</li>
+                    <!-- <span>
+                      <li class="text-warning">Show All</li>
+                    </span> -->
+                  </ul>
+                  </p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class=" col-lg-4">
+          <div class="card mb-3">
+            <div class="d-flex g-0 align-items-center justify-content-center">
+              <div class="col-md-4">
+                <img src="images/cata-h1-3.avif" class="img-fluid rounded-start" alt="...">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h6 class="card-title text-center ms-4">REPAIR PARTS</h6>
+                  <p class="card-text">
+                  <ul>
+                    <li>Brake Parts</li>
+                    <li>Engine Parts</li>
+                    <li>Exhaust Parts</li>
+                    <li>Fuel Delivery</li>
+                    <!-- <span>
+                      <li class="text-warning">Show All</li>
+                    </span> -->
+                  </ul>
+                  </p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row d-flex">
+        <div class=" col-lg-4">
+          <div class="card mb-3">
+            <div class="d-flex g-0 align-items-center justify-content-center">
+              <div class="col-md-4 ">
+                <img src="images/cata-h1-4.avif" class="img-fluid rounded-start" alt="...">
+              </div>
+              <div class="col-md-8 ">
+                <div class="card-body">
+                  <h6 class="card-title ms-4">LIGHTING</h6>
+                  <p class="card-text">
+                  <ul>
+                    <li>Air Intake Systems</li>
+                    <li>Engine Components</li>
+                    <li>Exhaust Systems</li>
+                    <li>Fuel DSystemsy</li>
+                    <!-- <span>
+                      <li class="text-warning">Show All</li>
+                    </span> -->
+                  </ul>
+                  </p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+        <div class=" col-lg-4">
+          <div class="card mb-3">
+            <div class="d-flex g-0 align-items-center justify-content-center">
+              <div class="col-md-4">
+                <img src="images/cata-h1-5.avif" class="img-fluid rounded-start" alt="...">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h6 class="card-title ms-4">AUDIO & ELECTRONICS</h6>
+                  <p class="card-text">
+                  <ul>
+                    <li>Batteries Power</li>
+                    <li>Wheels And Tyres</li>
+                    <li>Repair Parts</li>
+                    <li>Performance Parts</li>
+                    <!-- <span>
+                      <li class="text-warning">Show All</li>
+                    </span> -->
+                  </ul>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xs-12 col-lg-4">
+          <div class="card mb-3">
+            <div class="d-flex g-0 align-items-center justify-content-center">
+              <div class="col-md-4">
+                <img src="images/cata-h1-6.webp" class="img-fluid rounded-start" alt="...">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h6 class="card-title ms-4">WHEELS & TIRES</h6>
+                  <p class="card-text">
+                  <ul>
+                    <li>Custom Wheels</li>
+                    <li>Factory Wheels</li>
+                    <li>Lugs Nuts & Locks</li>
+                    <li>Tire Chains</li>
+                    <!-- <span>
+                      <li class="text-warning">Show All</li>
+                    </span> -->
+                  </ul>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  
+  <section class="weekly_offer">
+    <div class="container">
+      <div class="weekly-nav mt-5 ">
+        <h5 class="fw-bold mt-2 mb-3">WEEKLY <span class="fw-normal">OFFER</span></h5>
+        <ul class="d-flex ms-auto">
+          <li class="nav-link active"><a href="">SUZUKI</a></li>
+          <li class="text-muted"><a href="">AUDI</a></li>
+          <li class="text-muted"><a href="">HONDA</a> </li>
+        </ul>
+      </div>
+      <div class="row d-flex mb-5 weekly-cards">
+        
+       <div class="col-6 col-lg-3">
+        <div class="card" >
+          <img src="images/engine_parts.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">ARMANI</h5>
+            <p class="card-text ">Silencer 200 (New Generation Electro Engine)</p>
+            <div class="star-icons">
+              <i class="fa-solid fa-star" style="color: #df8219;"></i>
+
+              <i class="fa-solid fa-star" style="color: #ee811c;"></i>
+              <i class="fa-solid fa-star" style="color: #f1831c;"></i>
+              <i class="fa-solid fa-star" style="color: #df7016;"></i>
+              <i class="fa-regular fa-star"></i>
+              <br>
+              <span>&#8377; 25.00 <del class="">%500.00</del></span>
+            </div>
+          
+          </div>
+        </div>
+       </div>
+       <div class="col-lg-3 col-6">
+        <div class="card">
+          <img src="images/91IRNccjIlL._SL1200_.webp" class="card-img-top p-2" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">DOLCE & GABBANA</h5>
+            <p class="card-text">Automatic Battery Charger 800mA(no-sb)</p>
+            <div class="star-icons">
+              <i class="fa-solid fa-star" style="color: #df8219;"></i>
+
+              <i class="fa-solid fa-star" style="color: #ee811c;"></i>
+              <i class="fa-solid fa-star" style="color: #f1831c;"></i>
+              <i class="fa-solid fa-star" style="color: #df7016;"></i>
+              <i class="fa-regular fa-star"></i>
+              <br>
+              <span>&#8377; 25.00 <del class="">%500.00</del></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3  col-6">
+        <div class="card ">
+          <img src="images/61J8oX43wqL._SL1200.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">DONNA KARAN</h5>
+            <p class="card-text">Craftsman LT3000 20 HP Briggs & Stratton</p>
+            <div class="star-icons">
+              <i class="fa-solid fa-star" style="color: #df8219;"></i>
+
+              <i class="fa-solid fa-star" style="color: #ee811c;"></i>
+              <i class="fa-solid fa-star" style="color: #f1831c;"></i>
+              <i class="fa-solid fa-star" style="color: #df7016;"></i>
+              <i class="fa-regular fa-star"></i>
+              <br>
+              <span>&#8377; 25.00 <del class="">%500.00</del></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6">
+        <div class="card ">
+          <img src="images/Caloventor.webp" class="card-img-top p-3" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BULGARI</h5>
+            <p class="card-text">Aeroterma Ventilator 12V Car Heater</p>
+            <div class="star-icons">
+              <i class="fa-solid fa-star" style="color: #df8219;"></i>
+
+              <i class="fa-solid fa-star" style="color: #ee811c;"></i>
+              <i class="fa-solid fa-star" style="color: #f1831c;"></i>
+              <i class="fa-solid fa-star" style="color: #df7016;"></i>
+              <i class="fa-regular fa-star"></i>
+              <br>
+              <span>&#8377;25.00 <del class="">%500.00</del></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container-fluid peripherals">
+      <div class="container ">
+        <div id="carouselExampleIndicators" class="carousel slide">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row peri">
+
+                <div class="col text-light">
+                  <h5 class="fw-bold"> SAVE ON PERIPHERALS</h5>
+                  <h6> Turbo Disel Timing Belt (4ED, 2WD/4WD)</h6>
+                  <p id="countdown">Loading...</p>
+                  <div class="seconds "> days &nbsp; &nbsp; :&nbsp; &nbsp;Hrs &nbsp; &nbsp;: &nbsp;&nbsp; mins &nbsp;&nbsp; : &nbsp;&nbsp; secs</div>
+                </div>
+                <div class="col">
+                  <img src="images/slideshow-h1-v2-1_540x.webp" class="d-block " alt="...">
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item ">
+              <div class="row peri">
+                <div class="col">
+                  <img src="images/slideshow-h1-v2-2_540x.webp" class="d-block " alt="...">
+                </div>
+                <div class="col text-light">
+                  <h5 class="fw-bold"> SAVE ON PERIPHERALS</h5>
+                  <h6> Turbo Disel Timing Belt (4ED, 2WD/4WD)</h6>
+                  <p id="countdown1">Loading...</p>
+                  <div class="seconds "> days &nbsp; &nbsp; :&nbsp; &nbsp;Hrs &nbsp; &nbsp;: &nbsp;&nbsp; mins &nbsp;&nbsp; : &nbsp;&nbsp; secs</div>
+                </div>
+                
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row peri">
+
+                <div class="col text-light">
+                  <h5 class="fw-bold"> SAVE ON PERIPHERALS</h5>
+                  <h6> Turbo Disel Timing Belt (4ED, 2WD/4WD)</h6>
+                  <p id="countdown2">Loading...</p>
+                  <div class="seconds "> days &nbsp; &nbsp; :&nbsp; &nbsp;Hrs &nbsp; &nbsp;: &nbsp;&nbsp; mins &nbsp;&nbsp; : &nbsp;&nbsp; secs
+                    
+                  </div>
+                </div>
+                <div class="col">
+                  <img src="images/slideshow-h1-v3.webp" class="d-block " alt="...">
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      </div>
+  </section>
+  <section class="weekly_offer">
+    <div class="container">
+      <div class="weekly-nav mt-5 ">
+        <h5 class="fw-bold mt-2 mb-3">WHAT WE <span class="fw-normal">OFFER</span></h5>
+        <ul class="d-flex ms-auto">
+          <li class="nav-link active"><a href="">SUZUKI</a></li>
+          <li class="text-muted"><a href="">AUDI</a></li>
+          <li class="text-muted"><a href="">HONDA</a> </li>
+        </ul>
+      </div>
+      <div class="row   weekly-cards d-flex justify-content-between ">
+        <div class="col-lg-3 col-6">
+          <div class="card card-images ">
+            <img src="images/offer.webp" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">CL</h5>
+              <p class="card-text">1 Set Cover Cap for Oil Filter Housing</p>
+             <h6 class="fw-bold">&#8377; 110.00</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-6">
+          <div class="card">
+            <img src="images/offer1.webp" class="card-img-top p-3" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">DOLCE & GABBANA</h5>
+              <p class="card-text">Fully Automatic 6V/12V Battery Charger </p>
+              <h6 class="fw-bold">&#8377; 210.00</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-6">
+          <div class="card">
+            <img src="images/offer2.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">BULGARI</h5>
+              <p class="card-text">Powerbuilt 3 Gallon Heavy DUty Oil</p>
+              <h6 class="fw-bold">&#8377; 150.00</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-6">
+          <div class="card">
+            <img src="images/offer3.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">ARMANI</h5>
+              <p class="card-text">12V Solenoid Relay Switch for Trombetta(2Options)</p>
+              <h6 class="fw-bold">&#8377; 300.00</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wax-painting mt-5">
+    <div class="container">
+      <div class="row wax ">
+        <div class="col-12  col-lg-4">
+          <div class="card">
+            <img src="images/christian.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Christian Dior</h5>
+              <p class="card-text">Stanley 15Amp Battery Charger (BC50BS)</p>
+             <p class="text-dark fw-bold">&#8377; 40.00</p>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-xs-12 col-lg-4 ">
+          <div class="card" >
+            <img src="images/tyre.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h6 class="card-title">CHRISTIAN DIOR</h6>
+              <p class="card-text">Country Outpost Frontier s3000 Extreme (right-sb)</p>
+             <p class="text-dark fw-bold">&#8377; 40.00</p>
+              
+            </div>
+          </div>
+        </div>
+        <div class="col-xs-12  col-lg-4 planting">
+          <div class="row ">
+            <div class="plantin-img ">
+              <img src="images/wax-planting.jpg" class="card-img-top" alt="...">
+              </div>
+              <div class="  planting-content position-absolute mt-5 ms-5">
+                <h5 class="fw-normal">MAKE HER <span class="fw-bold text-dark"> <br>SHINE</span></h5>
+                <p>Complete Clean Kit</p>
+                <button class="btn btn-dark">
+                  Shop Now
+                </button>
+              </div>
+              </div>
+             
+              <div class="row mt-4">
+                <div class="plantin-img ">
+                  <img src="images/row-tyre.avif" class="card-img-top" alt="...">
+                  </div>
+                  <div class="  planting-content position-absolute mt-5 ms-5 ">
+                    <h5 class="fw-bold text-light"> GET A DISCOUNT <span class="fw-bold text-warning"> <br>30% OFF</span></h5>
+                    
+                  </div>
+                  </div>
+            </div>
+          </div>
+          
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="blogs mt-5 mb-5">
+    <div class="container">
+      <hr>
+      <div class="row">
+        <div class="col-lg-3 col-12 d-flex align-items-center ">
+          <div class="delivary-icon">
+<img src="images/lorry.png" alt="">
+          </div>
+          <div class="delivarypara p-3 mt-3">
+<h6>FREE DELIVERY</h6>
+<p>Worldwide from &#8377; 75</p>
+          </div>
+        </div>
+        
+        <div class="col-lg-3 col-12 d-flex align-items-center ">
+          <div class="delivary-icon">
+<img src="images/round.png" alt="">
+          </div>
+          <div class="delivarypara p-3 mt-3">
+<h6>EASY RETURNS</h6>
+<p>365 days for free returns</p>
+          </div>
+        </div>
+        
+        <div class="col-lg-3 col-12 d-flex align-items-center ">
+          <div class="delivary-icon">
+<img src="images/payment.png" alt="">
+          </div>
+          <div class="delivarypara p-3 mt-3">
+<h6>COMFORT PAYMENTS</h6>
+<p>Credit Cards Available</p>
+          </div>
+        </div>
+        
+        <div class="col-lg-3 col-12 d-flex align-items-center ">
+          <div class="delivary-icon">
+<img src="images/gifts.png" alt="">
+          </div>
+          <div class="delivarypara p-3 mmt-3">
+<h6>FREE GIFTS</h6>
+<p>Get gifts and discounts</p>
+          </div>
+        </div>
+      </div>
+      <hr>
+    </div>
+    
+  </section>
+  <!-- -------footer-------- -->
+  
+  <footer class="bg-dark mt-5 ">
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 logo">
+          <img src="images/logo.jpg" alt="" class="mb-1 mt-5">
+          <div class="foot-icon d-flex">
+            <i class="fa-solid fa-location-dot mt-1 pe-2" style="color: #ffffff;"></i>
+            <p class="text-light">N0.22, New Bypass Road, <br>
+              Seriyanthal <br>
+            Near By Raja Rani Mahal <br>
+          Thiruvannamalai <br>606604</p>
+          </div>
+          <div class="foot-icon d-flex">
+            <i class="fa-solid fa-phone mt-1 pe-2" style="color: #ffffff;"></i>
+            <p class="text-light"> +27 34 66 2455-198
+              <br>
+              Mon-Fri 9:00am to 8.00pm
+            </p>
+          </div>
+          <div class="foot-icon d-flex ">
+            <i class="fa-regular fa-envelope mt-1 pe-2" style="color: #ffffff;"></i>
+            <p class="text-light">
+              yuvarajelectricals.com
+
+            </p>
+
+          </div>
+          <h6 class="text-light fw-bold">JOIN US</h6>
+          <div class="mt-3 joinus mb-5">
+            <a href="mailto:sabirami5488@gmail.com" class="text-decoration-none pe-"><i class="fa-brands fa-facebook-f fa-xs"></i> </a>
+            <a href="" class="text-decoration-none pe-"><i class="fa-brands fa-instagram fa-xs"></i></a>
+            <a href="" class="text-decoration-none pe-"><i class="fa-brands fa-twitter fa-xs"></i></a>
+            <a href="" class="text-decoration-none pe-"><i class="fa-brands fa-pinterest-p fa-xs"></i></a>
+            <a href="" class="text-decoration-none pe-"><i class="fa-brands fa-youtube fa-xs"></i></a>
+            <a href="" class="text-decoration-none"><i class="fa-brands fa-vimeo-v fa-xs pe-3"></i></a>
+          </div>
+          <div class="last mt-5">
+           <a href="">© 2024 Yuvaraj Electicals . Designed by Vizweb Solutions</a> 
+          </div>
+        </div>
+        <div class="col-lg-2 information">
+          <h5 class="mt-5 text-light">INFORMATION</h5>
+          <div class="info-links">
+            <ul>
+              <li><a href=""> About Us</a></li>
+              <li><a href="">Customer Service</a></li>
+              <li><a href="">Privacy Policy</a></li>
+              <li><a href="">Search Terms</a></li>
+              <li><a href="">Contact Us</a></li>
+              <li><a href="">Order & Returns </a></li>
+              <li><a href="">Our Sitemap </a></li>
+
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-2 buyus">
+          <h5 class="mt-3 text-light  mt-5">WHY BUY FROM US</h5>
+          <div class="info-links">
+            <ul>
+              <li><a href=""> Shipping & Delivery</a></li>
+              <li><a href="">Secure Payment</a></li>
+              <li><a href="">Support</a></li>
+              <li><a href="">Guarantee</a></li>
+              <li><a href="">Terms & Condition</a></li>
+              <li><a href="">Returns </a></li>
+
+
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-5 ">
+          <h5 class="text-light fw-bold mt-5 "> SUBSCRIBE AND GET 5% OFF DISCOUNT</h5>
+          <p class=" text-light ">Subscribe to our Newsletter and get bonuses for the next purchase</p>
+          <form action="" class="sub">
+            <div class="form-group d-flex">
+              <label for="inputEmail"></label>
+              <input type="email" class="form-control  " id="inputEmail" placeholder="Enter Your Email">
+              <button class="btn btn-warning"> <i class="fa-regular fa-paper-plane" style="color: #121212;"></i></button>
+            </div>
+
+          </form>
+          <div class="accept mt-3 mb-5">
+            <h5 class="text-light fw-bold">
+              WE ACCEPT
+            </h5>
+            <div class="paycards mt-5">
+              <img src="images/debit-card1.png" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div id="back-to-top" onclick="topFunction()">
+    <i class="fa-solid fa-angle-up fa-2xl"></i>
+  </div>
+
+
+  <!-- Bootstrap -->
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+    
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+    integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+    crossorigin="anonymous"></script>
+    
+  <script src="index.js"></script>
+</body>
+
+</html>
